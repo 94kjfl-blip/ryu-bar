@@ -16,6 +16,8 @@ Footsteps: "Sound Effects Pack" by OwlishMedia (opengameart.org/content/sound-ef
 
 Music: original piece. Samples: VCSL and VSCO 2 CE (Versilian Studios), CC0 1.0. Shakuhachi from FluidR3 GM (c) Frank Wen, MIT License (text below)
 
+Sound effects: own mixes. Samples: VCSL (Versilian Studios), CC0 1.0. FluidR3 GM (c) Frank Wen, mono version (c) Michael Cowgill, Temple Blocks (c) Ethan Winer, MIT License (text below)
+
 Voices, processed:
 HTS Voice "NIT ATR503 M001" (c) Nagoya Institute of Technology and others, CC BY 3.0
 https://creativecommons.org/licenses/by/3.0/
