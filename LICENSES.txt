@@ -14,6 +14,8 @@ Card and chip sounds: "Casino Audio" by Kenney (kenney.nl), CC0 1.0
 
 Footsteps: "Sound Effects Pack" by OwlishMedia (opengameart.org/content/sound-effects-pack), CC0 1.0
 
+Music: original piece. Samples: VCSL and VSCO 2 CE (Versilian Studios), CC0 1.0. Shakuhachi from FluidR3 GM (c) Frank Wen, MIT License (text below)
+
 Voices, processed:
 HTS Voice "NIT ATR503 M001" (c) Nagoya Institute of Technology and others, CC BY 3.0
 https://creativecommons.org/licenses/by/3.0/
